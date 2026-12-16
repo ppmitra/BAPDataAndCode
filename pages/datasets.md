@@ -21,5 +21,3 @@ Comprehensive collection of standardized datasets for the Brain Architecture Pro
 
 ### Access
 All datasets are available under GNU GPL v3 license.
-
-[Browse Datasets](#) | [Download Instructions](#) | [Usage Guidelines](#)

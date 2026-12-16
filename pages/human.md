@@ -17,8 +17,6 @@ The Human Reference Atlas Framework provides a standardized approach for mapping
 - Anatomical landmarks
 - Cross-sectional views
 
-[View Human Atlas Details](/pages/human/atlas) | [Download Atlas Data](#)
-
 ---
 
 ## Available Data Sets
@@ -37,8 +35,6 @@ Comprehensive collection of standardized datasets for human brain architecture.
   - Registration results
   - Connectivity maps
 
-[Browse Human Datasets](/pages/human/datasets) | [Download Instructions](#)
-
 ---
 
 ## Registration Framework
@@ -51,8 +47,6 @@ Tools and documentation for registering your data with the human reference atlas
 2. Download reference data
 3. Prepare your data
 4. Run registration
-
-[View Registration Documentation](/pages/human/registration) | [Download Tools](#)
 
 ---
 
@@ -71,8 +65,6 @@ Collection of analysis scripts and notebooks.
 - Statistical analysis
 - Visualization tools
 - Data processing pipelines
-- 
-[View Code Documentation](/pages/human/codes) | [GitHub Repository](#) 
 
 ---
 

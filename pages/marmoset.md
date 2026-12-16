@@ -17,8 +17,6 @@ The Marmoset Reference Atlas Framework provides a standardized approach for mapp
 - Anatomical landmarks
 - Cross-sectional views
 
-[View Marmoset Atlas Details](/pages/marmoset/atlas) | [Download Atlas Data](#)
-
 ---
 
 ## Available Data Sets
@@ -37,8 +35,6 @@ Comprehensive collection of standardized datasets for marmoset brain architectur
   - Registration results
   - Feature maps
 
-[Browse Marmoset Datasets](/pages/marmoset/datasets) | [Download Instructions](#)
-
 ---
 
 ## Registration Framework
@@ -51,8 +47,6 @@ Tools and documentation for registering your data with the marmoset reference at
 2. Download reference data
 3. Prepare your data
 4. Run registration
-
-[View Registration Documentation](/pages/marmoset/registration) | [Download Tools](#)
 
 ---
 
@@ -71,5 +65,3 @@ Collection of analysis scripts and notebooks.
 - Statistical analysis
 - Visualization tools
 - Data processing pipelines
-
-[View Code Documentation](/pages/marmoset/codes) | [GitHub Repository](#) 

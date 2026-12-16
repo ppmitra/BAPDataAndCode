@@ -82,5 +82,3 @@ Collection of analysis scripts and notebooks.
 - Feature extraction utilities
 - Segmentation helpers
 - [align-qc](/pages/align-qc) - Tools for quality control and clean up 3D reconstruction of nissls, and for performing semi-automatic rigid alignment (registration) using manual point selection and gradient-based optimization.
-
-[View Code Documentation](/pages/mouse/codes) | [GitHub Repository](#) 
