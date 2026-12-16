@@ -21,5 +21,3 @@ Detailed documentation for using the Reference Atlas Framework:
 2. Basic Usage
 3. Advanced Features
 4. API Reference
-
-[Download Atlas Data](#) | [View Documentation](#) | [Example Usage](#)

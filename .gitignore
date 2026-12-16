@@ -3,4 +3,4 @@ Gemfile.lock
 node_modules
 vendor
 _site
-
+removed_links_report.csv
